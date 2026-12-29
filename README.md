@@ -1,23 +1,30 @@
-# Ewnaskia's Dev Projects
+# 'Ewnaskia &nbsp; / &nbsp; Proje dizini · Project index
 
-Welcome to my personal development hub!  
-Here I collect all my **web**, **software**, and **automation** projects.
+[← Profil / Profile](https://github.com/Ewnaskia) &nbsp; · &nbsp; [Repolar / Repositories](https://github.com/Ewnaskia?tab=repositories)
 
-## 🕸 Web Projects
-- Portfolio site built with HTML/CSS/JS  
-- Mini web apps (Weather, To-do, Notes)
+Projelerimin çoğunu yapay zekâ desteğiyle geliştiriyorum. Aşağıdaki bağlantılar doğrudan projelerin kendi sayfalarına gider.
 
-## 💻 Software Tools
-- Python automation scripts  
-- File and image utilities  
+I build most of my projects with AI. The links below lead to each project's own repository.
 
-## 🚀 Tech Stack
-HTML • CSS • JavaScript • Python • Node.js • Flask • AI APIs
+## Projeler · Projects
 
-## 📈 Goals
-- Learn & showcase small useful tools  
-- Build web projects with modern UI  
-- Experiment with AI + automation
+| Repo | Arayüz / Interface | Teknoloji / Stack |
+| --- | --- | --- |
+| [EwnaTool](https://github.com/Ewnaskia/EwnaTool) | Terminal / Command line | Python · Rust |
+| [Vuln-Scanner](https://github.com/Ewnaskia/Vuln-Scanner) | Masaüstü / Desktop | Python · CustomTkinter |
 
----
-🧠 Created and maintained by Ewnaskia.
+## Deneyler · Experiments
+
+| Alan / Area | Türkçe | English |
+| --- | --- | --- |
+| Web | Portfolyo sitesi, hava durumu, görev listesi ve not uygulamaları | Portfolio site, weather, to-do and notes apps |
+| Python | Dosya ve görsel işlemleri için otomasyon betikleri | Automation scripts for files and images |
+
+**Web** &nbsp; `HTML` `CSS` `JavaScript` `Node.js` `Flask`  
+**Otomasyon / Automation** &nbsp; `Python` `AI APIs`
+
+## Hedefler · Goals
+
+Günlük işler için küçük araçlar geliştirmek, web arayüzleri tasarlamak ve yapay zekâyla otomasyon üzerine denemeler yapmak istiyorum.
+
+I want to build small tools for everyday tasks, design web interfaces and experiment with AI-assisted automation.
