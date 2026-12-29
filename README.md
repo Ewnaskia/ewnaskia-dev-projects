@@ -15,6 +15,10 @@ I build most of my projects with AI. The links below lead to each project's own 
 
 ## Deneyler · Experiments
 
+Bu bölümdeki fikirler için bu repoda kaynak kod yok. Yukarıdaki iki proje kendi repolarında yer alıyor.
+
+This repository tracks ideas for the experiments below. The two projects above have their own repositories.
+
 | Alan / Area | Türkçe | English |
 | --- | --- | --- |
 | Web | Portfolyo sitesi, hava durumu, görev listesi ve not uygulamaları | Portfolio site, weather, to-do and notes apps |
@@ -28,3 +32,7 @@ I build most of my projects with AI. The links below lead to each project's own 
 Günlük işler için küçük araçlar geliştirmek, web arayüzleri tasarlamak ve yapay zekâyla otomasyon üzerine denemeler yapmak istiyorum.
 
 I want to build small tools for everyday tasks, design web interfaces and experiment with AI-assisted automation.
+
+---
+
+[Dizinin lisansı / Index license](./LICENSE) · Her projenin lisansı kendi reposunda yer alır. Each project has its own license file.
